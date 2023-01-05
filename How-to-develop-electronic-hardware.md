@@ -36,25 +36,42 @@ When you tested and refined the design and are read to commit the final version 
 ## Tools
 ### LTSpice for simulation
 
+LTSpice is a free, high-performance SPICE (Simulation Program with Integrated Circuit Emphasis) simulation software program developed by Linear Technology Corporation (LTC). It is widely used in the design and analysis of analog and digital circuits, particularly in the fields of power electronics and radio frequency (RF) design.
+LTSpice is a free, high-performance SPICE (Simulation Program with Integrated Circuit Emphasis) simulation software program developed by Linear Technology Corporation (LTC). It is widely used in the design and analysis of analog and digital circuits, particularly in the fields of power electronics and radio frequency (RF) design.
+
+LTSpice allows users to create and simulate circuits using a wide range of electronic components and models. It includes a library of over 500 passive and active components, as well as models for various LTC ICs. It also includes powerful analysis tools that allow users to analyze the performance of their circuits under different operating conditions.
+
+To install LTSpice, follow these steps:
+
+* Download the installation file: Go to the Linear Technology website (https://www.analog.com/en/design-center/design-tools-and-calculators/ltspice-simulator.html) and click the "Download LTspice" button. Save the installation file to your computer.
+* Install LTSpice: Double-click the installation file and follow the prompts to install LTSpice on your computer.
+* Launch LTSpice: Once the installation is complete, you can launch LTSpice by clicking the icon on your desktop or in the start menu.
+
+To get started with LTSpice, you may find the following resources helpful:
+* https://www.analog.com/en/education/education-library/videos/video-series/ltspice-getting-started-tutorial.html
+* https://learn.sparkfun.com/tutorials/getting-started-with-ltspice/all
+* https://web.mit.edu/6.101/www/s2020/handouts/LTSpiceIntro.pdf
+
 ### KiCAD for PCB design
 
 KiCad is a free and open-source software suite for electronic design automation (EDA). It is used to design electronic schematics and printed circuit boards (PCBs).
 
 KiCad includes a number of features and tools for designing electronic circuits and PCBs, such as:
 
-Schematic capture: Allows users to create and edit electronic schematics.
+* Schematic capture: Allows users to create and edit electronic schematics.
 PCB layout: Allows users to create and edit PCB layouts, including placing and routing components and tracks.
-Simulation: Includes a simulation engine for simulating electronic circuits.
-Gerber output: Generates Gerber files, which are used to manufacture PCBs.
-KiCad is available for Windows, macOS, and Linux, and is widely used by hobbyists, educators, and professionals for a variety of electronic design projects.
+* Simulation: Includes a simulation engine for simulating electronic circuits.
+*Gerber output: Generates Gerber files, which are used to manufacture PCBs.
+
+KiCad is available for Windows, macOS and Linux
 
 To install KiCad, follow these steps:
 
-Download the latest version of KiCad from the official website (https://docs.kicad-pcb.org/stable/en/getting_started/install.html#installation).
-Follow the installation instructions for your operating system. On Windows, this will involve running the installation executable and following the prompts. On macOS and Linux, you may need to use a package manager to install KiCad.
-To get started with KiCad, you may find the following resources helpful:
+* Download the latest version of KiCad from the official website (https://docs.kicad-pcb.org/stable/en/getting_started/install.html#installation).
+* Follow the installation instructions for your operating system. On Windows, this will involve running the installation executable and following the prompts. On macOS and Linux, you may need to use a package manager to install KiCad.
+* To get started with KiCad, you may find the following resources helpful:
 
-The official KiCad documentation (https://docs.kicad-pcb.org/stable/en/): Provides detailed information on using KiCad and its various features.
-The KiCad YouTube channel (https://www.youtube.com/user/KiCadVideo): Offers a variety of tutorials and demonstrations on using KiCad.
-The KiCad forum (https://forum.kicad.info/): A community forum where you can ask questions and get help from other KiCad users.
-Additionally, there are many online tutorials and resources available that can help you learn how to use KiCad. A simple web search for "KiCad tutorial" or "getting started with KiCad" should yield a wide range of results.
+> The official KiCad documentation (https://docs.kicad-pcb.org/stable/en/): Provides detailed information on using KiCad and its various features.
+> The KiCad YouTube channel (https://www.youtube.com/user/KiCadVideo): Offers a variety of tutorials and demonstrations on using KiCad.
+> The KiCad forum (https://forum.kicad.info/): A community forum where you can ask questions and get help from other KiCad users.
+> Additionally, there are many online tutorials and resources available that can help you learn how to use KiCad. A simple web search for "KiCad tutorial" or "getting started with KiCad" should yield a wide range of results.
