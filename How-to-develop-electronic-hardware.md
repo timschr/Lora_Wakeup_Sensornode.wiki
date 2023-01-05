@@ -1,4 +1,4 @@
-# How to develop electronic hardware?
+# Introduction to the electronic hardware development process
 ## From idea to printed circuit board (PCB)
 
 ### Preparation
@@ -69,9 +69,8 @@ To install KiCad, follow these steps:
 
 * Download the latest version of KiCad from the official website (https://docs.kicad-pcb.org/stable/en/getting_started/install.html#installation).
 * Follow the installation instructions for your operating system. On Windows, this will involve running the installation executable and following the prompts. On macOS and Linux, you may need to use a package manager to install KiCad.
-* To get started with KiCad, you may find the following resources helpful:
 
-> The official KiCad documentation (https://docs.kicad-pcb.org/stable/en/): Provides detailed information on using KiCad and its various features.
-> The KiCad YouTube channel (https://www.youtube.com/user/KiCadVideo): Offers a variety of tutorials and demonstrations on using KiCad.
-> The KiCad forum (https://forum.kicad.info/): A community forum where you can ask questions and get help from other KiCad users.
-> Additionally, there are many online tutorials and resources available that can help you learn how to use KiCad. A simple web search for "KiCad tutorial" or "getting started with KiCad" should yield a wide range of results.
+To get started with KiCad, you may find the following resources helpful:
+* The official KiCad documentation (https://docs.kicad-pcb.org/stable/en/): Provides detailed information on using KiCad and its various features.
+* The KiCad YouTube channel (https://www.youtube.com/user/KiCadVideo): Offers a variety of tutorials and demonstrations on using KiCad.
+* The KiCad forum (https://forum.kicad.info/): A community forum where you can ask questions and get help from other KiCad users.
