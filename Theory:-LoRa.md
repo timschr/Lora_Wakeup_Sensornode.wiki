@@ -1,5 +1,6 @@
-# LoRa
+# Long Range (LoRa)
 ## What is LoRa & what is it used for?
+* LoRa vs. LoRaWAN
 
 ## How does LoRa works
 
