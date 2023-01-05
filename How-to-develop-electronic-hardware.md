@@ -1,6 +1,7 @@
 # Introduction to the electronic hardware development process
-## From idea to printed circuit board (PCB)
+This page gives an overview on which steps you need to take to create your own electronic hardware. The process is divided into preparation, prototyping, design the PCB and the reiterate through these steps. This project is documented from from the first thoughts to the final PCB in this wiki, so you can follow along the process.
 
+## From idea to printed circuit board (PCB)
 ### Preparation
 1. Define the function of the circuit: Clearly define what you want the circuit to do. This will help guide your design decisions and ensure that the circuit meets your requirements.
 2. Choose the components: Select the components that you will use in your circuit. Consider factors such as the required performance, size, cost, and availability of the components.
