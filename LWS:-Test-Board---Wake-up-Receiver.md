@@ -1,0 +1,1 @@
+# LWS: Test Board - Wake-up Receiver
