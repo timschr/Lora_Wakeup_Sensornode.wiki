@@ -6,3 +6,4 @@ Content
 - What do you need to consider when charing a battery?
 - LDO: which properties are important?
 - Inspiration from other open source project!
+- Why add coin cell slot? You don't have do use it, also can connect JST-Connector LiPO
