@@ -1,0 +1,9 @@
+- JLC Plugin for Kicad very handy (also available for other pcb companies) --> Link
+- Upload gerber.zip from production files --> if not use plugin here link for kicad export tutorial
+- For Wake-up receiver choose:
+Impedance control + Material:JLC7628
+Assembly (optional)
+- Check the parts available for the design, especially if the part package matches.
+- If the parts are not available the need to be ordered separately e.g. at mouser.com
+- Know Errors in part placement: the 5 u.FL connectors are not positioned in the correct spot + IC1 needs to be turned 180°
+- 
